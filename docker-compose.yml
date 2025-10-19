@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  superset:
+    image: apache/superset:latest
+    container_name: superset
+    ports:
+      - "8088:8088"
+    environment:
+      - SUPERSET_SECRET_KEY=your-secret-key-here
+    volumes:
+      - superset_data:/app/superset_home
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:13
+    container_name: superset_db
+    environment:
+      - POSTGRES_DB=superset
+      - POSTGRES_USER=superset
+      - POSTGRES_PASSWORD=superset
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  superset_data:
+  postgres_data:

@@ -1,0 +1,48 @@
+2025-10-16 20:21:03,811 - INFO - Press Ctrl+C to stop
+2025-10-16 20:21:03,812 - INFO - 
+--- Generation Cycle 1 ---
+2025-10-16 20:21:13,842 - INFO - 
+--- Generation Cycle 2 ---
+2025-10-16 20:21:23,848 - INFO - 
+--- Generation Cycle 3 ---
+2025-10-16 20:22:13,143 - INFO - Press Ctrl+C to stop
+2025-10-16 20:22:13,143 - INFO - 
+--- Generation Cycle 1 ---
+2025-10-16 20:22:23,160 - INFO - 
+--- Generation Cycle 2 ---
+2025-10-16 20:22:33,165 - INFO - 
+--- Generation Cycle 3 ---
+2025-10-16 20:25:08,603 - INFO - Press Ctrl+C to stop
+2025-10-16 20:25:08,604 - INFO - 
+--- Generation Cycle 1 ---
+2025-10-16 20:25:18,616 - INFO - 
+--- Generation Cycle 2 ---
+2025-10-16 20:45:46,529 - ERROR - ERROR: Database connection failed: 
+2025-10-16 20:45:46,530 - INFO - Please check your database configuration:
+2025-10-16 20:45:46,530 - INFO -   Host: localhost
+2025-10-16 20:45:46,530 - INFO -   Port: 5432
+2025-10-16 20:45:46,530 - INFO -   Database: techno_events
+2025-10-16 20:45:46,530 - INFO -   User: techno_user
+2025-10-16 20:46:15,441 - ERROR - ERROR: Database connection failed: 
+2025-10-16 20:46:15,441 - INFO - Please check your database configuration:
+2025-10-16 20:46:15,441 - INFO -   Host: localhost
+2025-10-16 20:46:15,441 - INFO -   Port: 5432
+2025-10-16 20:46:15,441 - INFO -   Database: techno_events
+2025-10-16 20:46:15,441 - INFO -   User: techno_user
+2025-10-16 20:46:34,054 - ERROR - ERROR: Database connection failed: 
+2025-10-16 20:46:34,055 - INFO - Please check your database configuration:
+2025-10-16 20:46:34,055 - INFO -   Host: localhost
+2025-10-16 20:46:34,055 - INFO -   Port: 5432
+2025-10-16 20:46:34,055 - INFO -   Database: techno_events
+2025-10-16 20:46:34,055 - INFO -   User: techno_user
+2025-10-16 21:20:59,460 - ERROR - ERROR: Database connection failed: 
+2025-10-16 21:20:59,460 - INFO - Please check your database configuration:
+2025-10-16 21:20:59,461 - INFO -   Host: localhost
+2025-10-16 21:20:59,461 - INFO -   Port: 5432
+2025-10-16 21:20:59,461 - INFO -   Database: techno_events
+2025-10-16 21:20:59,461 - INFO -   User: techno_user
+2025-10-17 11:30:19,125 - INFO - Запуск генератора данных с интервалом 10 секунд
+2025-10-17 11:30:19,137 - WARNING - Не найдены пользователь или событие для генерации
+2025-10-17 11:30:29,193 - ERROR - Ошибка при вставке favoriteartists: ОШИБКА:  значение NULL в столбце "id" отношения "favoriteartists" нарушает ограничение NOT NULL
+DETAIL:  Ошибочная строка содержит (null, 10, 4).
+
