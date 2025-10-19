@@ -1,0 +1,7 @@
+{
+  "dashboard_title": "User Behavior Analytics", 
+  "description": "Аналитика поведения пользователей и предпочтений",
+  "slug": "user-behavior-analytics",
+  "position_json": "{\n  \"DASHBOARD_VERSION_KEY\": \"v2\",\n  \"ROOT_ID\": {\n    \"children\": [\"GRID_ID\"],\n    \"id\": \"ROOT_ID\",\n    \"type\": \"ROOT\"\n  },\n  \"GRID_ID\": {\n    \"children\": [\"ROW-1\", \"ROW-2\"],\n    \"id\": \"GRID_ID\",\n    \"type\": \"GRID\"\n  },\n  \"ROW-1\": {\n    \"children\": [\"CHART-7\", \"CHART-8\"],\n    \"id\": \"ROW-1\",\n    \"meta\": {\"0\": 6, \"1\": 6},\n    \"type\": \"ROW\"\n  },\n  \"ROW-2\": {\n    \"children\": [\"CHART-9\", \"CHART-10\"],\n    \"id\": \"ROW-2\",\n    \"meta\": {\"0\": 6, \"1\": 6},\n    \"type\": \"ROW\"\n  }\n}",
+  "metadata": "{\n  \"filter_scopes\": {\n    \"CHART-7\": {\n      \"country\": {\"scope\": [\"ROOT_ID\"], \"immune\": [\"CHART-8\", \"CHART-9\", \"CHART-10\"]}\n    }\n  },\n  \"refresh_frequency\": 300\n}"
+}
